@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://anbu.coxet.com/">Website &amp; install</a> ·
+  <a href="https://anbuscrolls.coxet.com/">ANBU Scrolls (game wiki)</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
@@ -21,12 +22,27 @@
 
 ## What it is
 
-ANBU Terminal is a Windows app that plays the daily grind of a mobile game that runs in **MuMu Player**. It does not
+ANBU Terminal is a Windows app that plays the daily grind of the mobile game **Shinobi: Tailed Genesis** (see [The game](#the-game)) running in
+**MuMu Player**. It does not
 replay a fixed list of clicks: it **looks at the screen** (pixel checks + OCR), works out which screen the game is on,
 and only then decides what to tap. On a screen it does not recognise, it **touches nothing**.
 
 It was built from scratch with AI-assisted development ("vibe coding") and shipped to real players as a full product:
 installer, auto-updater, GUI, website, changelog and an automated test suite.
+
+## The game
+
+ANBU Terminal is built for **Shinobi: Tailed Genesis**, a ninja-themed mobile RPG for Android. Players collect ninjas,
+build lineups and progress through many daily activities: towers and element trials, story stages, PvP (Ranked Battle),
+squad events, exploration and scheduled World Boss fights. Most of this is the same routine every day – which is
+exactly what ANBU Terminal automates. The game runs on the PC inside the MuMu Player emulator.
+
+### ANBU Scrolls – the companion wiki
+
+**[anbuscrolls.coxet.com](https://anbuscrolls.coxet.com/)** is a fan-made wiki for the game: ninjas, jutsu, awakening
+tiers and more, all in one searchable place. It was also built with AI: the game's Android package (APK) and its live
+client data were reverse-engineered and decoded into structured pages (current data: client pack 345274,
+4 Nov 2026). It is the best place to look up what the game is about and how its ninjas work.
 
 ## Features
 
@@ -125,7 +141,8 @@ Every fix comes with a test that fails on the old code.
 
 ## Disclaimer
 
-ANBU Terminal is a fan-made project and is not affiliated with, endorsed by or connected to the game's publisher.
+ANBU Terminal and ANBU Scrolls are fan-made projects. They are not affiliated with, endorsed by or connected to
+Shinobi: Tailed Genesis or its publisher; all game names and content belong to their owners.
 Automation tools may be against a game's terms of service – use it at your own risk.
 
 ## Credits
