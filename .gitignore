@@ -179,3 +179,18 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# ---- ANBU Terminal: user / run-time files, never in the repo
+venv/
+app_backup/
+_tmp/
+bot_log.txt
+bot_debug.txt
+bot_unknown.png
+bot_unknown.txt
+bot_ocr_*.bmp
+daily_config.json
+gui_settings.json
+*.zip
+*.zip.sha256
+release-ready/
+releases/
