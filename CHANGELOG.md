@@ -2,6 +2,20 @@
 
 All notable changes to ANBU Terminal are listed here.
 
+## [2.1.0] - 2026-12-02
+
+### Added
+- Squad Assembly: when the game takes your Spiritual Beasts off after a Stage Failed, the bot puts them back (X, Beasts, 1, Save) and carries on. Only after a Stage Failed, at most twice.
+
+### Changed
+- World Boss from Call of the Wind, Lost Tower and Tsukuyomi World goes straight through the Realm Adventure map to Leaf Village Defense and back, without the trip through the village.
+- Safer when leaving a mode: the pause menu, pop-ups, result screens and the Back arrow are tapped only after the same screen was seen twice in a row, never in the middle of an animation.
+
+### Fixed
+- World Boss was missed from Call of the Wind: the "Continue to exit?" reminder got Cancel again and again. It now gets Confirm.
+- The pause menu is found also with a bright skill flash behind it, and that screen is no longer taken for Low Power Mode.
+- Windows 11: the taskbar button showed a blank page instead of the mask. If you pinned ANBU Terminal to the taskbar, pin it again once.
+
 ## [2.0.0] - 2026-11-17
 
 ### Added

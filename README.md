@@ -6,7 +6,8 @@
 
 <p align="center">
   <b>Smart game automation for Windows: it reads the screen, decides, and taps.</b><br>
-  One-line install · automatic updates · no admin rights
+  One-line install · automatic updates · no admin rights<br>
+  <sub>Final release <b>2.1.0</b> (December 2026) – the project is complete and no longer maintained.</sub>
 </p>
 
 <p align="center">
@@ -107,7 +108,7 @@ installer/
   install.ps1        the one-line installer (Python, venv, shortcuts)
   launcher.py        auto-update: download, SHA-256 check, backup, rollback, start
 dev/
-  NOTES.md           working notes, START_HERE.md, DAILY_TASKS.md (next big feature)
+  NOTES.md           working notes, START_HERE.md, LEGACY.md (how to pick the project up again)
   tests/             run_tests.py + 26 suites + real screenshots in tests/data
   versions/          exact copies of released files (tests compare against them)
 docs/                pictures for this page
@@ -132,6 +133,7 @@ Every fix comes with a test that fails on the old code.
 
 | Version | Date | Highlights |
 |---|---|---|
+| 2.1.0 | 2026-12-02 | Final release: Spiritual Beasts put back in Squad Assembly, faster World Boss trips, safer taps |
 | 2.0.0 | 2026-11-17 | Sensory Exploration, Call of the Wind, Squad Assembly, Low Power Mode wake-up, new look |
 | 1.2.2 | 2026-11-08 | Stability fixes for slow PCs, ADB reconnect |
 | 1.2.1 | 2026-11-06 | New launcher with in-place update and rollback |

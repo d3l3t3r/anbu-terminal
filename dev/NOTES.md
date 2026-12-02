@@ -1,7 +1,8 @@
 # ANBU Terminal - working notes (read AFTER dev/START_HERE.md; keep this file current: replace, do not append; max ~120 lines)
 
 Hashes (sha256, first 12): bot.py 671d6ee6432d | gui.py 974a5d1f39e6 | anbu_bg.jpg 15e9a384a08e   -> verify with `sha256sum bot.py gui.py` at the start of every chat.
-Published: up to 2.0.0 (2026-11-17, zip 335234 B, sha 0ad5402c3016). Exact copies in dev/versions/*_released-2.0.0.py. Next version must be > 2.0.0.
+Published: up to 2.1.0 (2026-12-02, zip 337826 B, sha 54ba0e28b8cb) - the FINAL version: the user retired from the game and closed the project.
+Exact copies in dev/versions/*_released-2.1.0.py. Daily Tasks was CANCELLED (never to be built). Any later chat = questions only (see LEGACY.md).
 
 ## User rules
 - Chat in Romanian; everything in the app (code, comments, logs, GUI, README, CHANGELOG) in English; "MuMu Player" (two words, no version). Follow claude/coding-session-prompt.md.
@@ -14,7 +15,7 @@ Published: up to 2.0.0 (2026-11-17, zip 335234 B, sha 0ad5402c3016). Exact copie
 ## Layout and commands
 - bot.py (engine), gui.py (window), start_gui.bat, anbu_bg.jpg (the mask). dev/NOTES.md, dev/START_HERE.md, dev/pack.py, dev/versions/,
   dev/tests/ (suites + data/ = ~160 JPEG fixtures).
-- `python3 dev/tests/run_tests.py` = ALL 23 suites in parallel (~110 s). Expected: "ALL GREEN: 23 suites, 437/437 checks".
+- `python3 dev/tests/run_tests.py` = ALL 26 suites in parallel (~140 s). Expected: "ALL GREEN: 26 suites, 460/460 checks".
   Flaky under heavy load (seen once, passed on rerun): log_test 'Fight #1', tw_clear look counts.
 - Every fix gets a test that FAILS on the old code (compare with dev/versions or a /tmp backup); a new suite goes into SUITES.
 - `python3 dev/pack.py` = anbu-dev.zip (bot.py, gui.py, start_gui.bat, anbu_bg.jpg, dev/). Sandbox: Python 3.12/3.13, Pillow, no tkinter
@@ -82,19 +83,7 @@ Published: up to 2.0.0 (2026-11-17, zip 335234 B, sha 0ad5402c3016). Exact copie
   The bot's \r\n endings are stripped (no doubled lines in Copy diagnostics). URL_RESOLUTION = the user's Google search.
   Help: 19 sections, search (Ctrl+F), last two DISCLAIMER and CREDITS ("ANBU Terminal (c) 2026 d3l3t3r - Special thanks to jman").
 
-## Changelog: see CHANGELOG.md ([2.0.0] published). Draft for the next release: Fixed - Windows 11: the taskbar button showed a blank page instead of the mask
-  (Windows kept a broken icon for the old taskbar id; new APP_ID d3l3t3r.AnbuTerminal.2 - a pinned button must be pinned again once).
-  Fixed - World Boss from Call of the Wind: after Pause -> Exit the game asks 'leave?' (Friendly Reminder); the bot pressed Cancel
-  in a loop and missed the boss. go_to_village now presses Confirm on a reminder right after Exit (max 2); other reminders still Cancel (wind_exit_test).
-  Added - Squad Assembly: after a Stage Failed the game sometimes takes the spiritual beasts off ('You can still deploy spiritual
-  beasts' reminder after Confirm). Only then: X (1251,340) -> paw (1647,68) -> tab 1 (231,212) -> Save (958,929) -> Confirm; max 2 per
-  Stage Failed; elsewhere touch nothing. States 'beasts' (checked before 'lose': its Save passes Challenge Again) / 'reminder' (beast_test).
-  Changed - World Boss from Call of the Wind / Lost Tower / Tsukuyomi: go_to_village(realm_ok=True) stops on the Realm Adventure map
-  (_realm_map_visible: gold title + green) -> Leaf Village Defense by OCR label; after the boss Back -> map -> the mode by label.
-  Label not read -> Back to the village, the old route. Pause menu also behind a bright skill flash (mean <= 80 + cream labels);
-  Low Power never fires on a pause menu (its tap). wind_wb_test, data/windwb.
-  go_to_village taps pause menu / reminder / result / unknown (Back) only when the same screen is seen in 2 looks in a row (unknown: also
-  standing still); 40 looks max. Low Power is woken by screenshot() itself (tested on the WB trip).
+## Changelog: see CHANGELOG.md ([2.1.0] published 2026-12-02, final). Nothing pending.
 
 ## Why it is built this way (do not undo without a reason)
 - Taps are fixed 1920x1080 coordinates; recognition = Pillow pixels + OCR (Windows OCR through PowerShell; rapidocr optional). No OpenCV
